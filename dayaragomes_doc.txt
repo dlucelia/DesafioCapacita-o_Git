@@ -1,0 +1,5 @@
+ print("1. Cadastrar")
+        print("2. Listar")
+        print("3. Registrar atendimento")
+        print("4. Listar atendimentos")
+        print("0. Sair")
